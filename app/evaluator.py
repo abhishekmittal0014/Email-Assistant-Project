@@ -2,9 +2,9 @@ import json
 import os
 import time
 from groq import Groq
-from dotenv import load_dotenv  # 1. Add this import
+from dotenv import load_dotenv  
 
-# 2. Add this line to load your .env file
+
 load_dotenv()
 
 
