@@ -1,0 +1,112 @@
+[
+    {
+        "id": 1,
+        "intent": "Follow up after a sales discovery call",
+        "facts": [
+            "Met on Tuesday",
+            "Discussed the Enterprise Plan",
+            "Offered a 15% discount if signed by Friday"
+        ],
+        "tone": "Professional and persuasive",
+        "reference_email": "Subject: Following up - Enterprise Plan Discount\n\nDear Client,\n\nIt was a pleasure meeting on Tuesday to discuss our Enterprise Plan. To help you get started, we are offering a 15% discount if the agreement is signed by this Friday. Looking forward to hearing from you."
+    },
+    {
+        "id": 2,
+        "intent": "Resignation from current position",
+        "facts": [
+            "Last day is May 30th",
+            "Grateful for the opportunities",
+            "Will assist in transition"
+        ],
+        "tone": "Formal and respectful",
+        "reference_email": "Subject: Resignation - [Name]\n\nDear Manager,\n\nPlease accept this letter as formal notification that I am resigning from my position. My last day will be May 30th. I am grateful for the opportunities I've had here and will do my best to ensure a smooth transition."
+    },
+    {
+        "id": 3,
+        "intent": "Request for proposal (RFP) details",
+        "facts": [
+            "Need technical specs",
+            "Project deadline is Q4",
+            "Budget range is 50k-75k"
+        ],
+        "tone": "Direct and business-like",
+        "reference_email": "Subject: Request for Technical Specifications\n\nHi Team,\n\nWe are looking for technical specs for the upcoming project. Our deadline is Q4 and we have a budget of 50k-75k. Please provide the details by EOD."
+    },
+    {
+        "id": 4,
+        "intent": "Apology for a delayed project",
+        "facts": [
+            "Delay due to server outage",
+            "New ETA is Wednesday",
+            "Providing a service credit"
+        ],
+        "tone": "Empathetic and apologetic",
+        "reference_email": "Subject: Project Delay Update\n\nI sincerely apologize for the delay. A server outage impacted our timeline. The new ETA is Wednesday. We are providing a service credit as a token of our apology."
+    },
+    {
+        "id": 5,
+        "intent": "Invitation to a networking event",
+        "facts": [
+            "Location: Rooftop Lounge",
+            "Time: 6 PM Thursday",
+            "Open bar and snacks provided"
+        ],
+        "tone": "Casual and inviting",
+        "reference_email": "Subject: Join us this Thursday!\n\nHey there! Come join us at the Rooftop Lounge at 6 PM this Thursday for some networking. There's an open bar and snacks. See you there!"
+    },
+    {
+        "id": 6,
+        "intent": "Performance review feedback request",
+        "facts": [
+            "Completed the Q1 goals",
+            "Seeking feedback on leadership skills",
+            "Available Monday morning"
+        ],
+        "tone": "Professional and proactive",
+        "reference_email": "Subject: Q1 Feedback Request\n\nHi,\n\nI've completed my Q1 goals and would like to request feedback on my leadership skills. I'm available Monday morning to chat."
+    },
+    {
+        "id": 7,
+        "intent": "Urgent request for system access",
+        "facts": [
+            "Locked out of the CRM",
+            "Client meeting in 1 hour",
+            "Username: abhishek_dev"
+        ],
+        "tone": "Urgent and concise",
+        "reference_email": "Subject: URGENT: CRM Access Needed\n\nIT Team,\n\nI am locked out of the CRM (abhishek_dev) and have a client meeting in 1 hour. Please reset my access immediately."
+    },
+    {
+        "id": 8,
+        "intent": "Thank you note after an interview",
+        "facts": [
+            "Interviewed for AI Engineer role",
+            "Enjoyed discussing RAG pipelines",
+            "Mentioned knowledge graphs"
+        ],
+        "tone": "Appreciative and professional",
+        "reference_email": "Subject: Thank You - AI Engineer Interview\n\nDear Hiring Team,\n\nThank you for the opportunity to interview today. I enjoyed our discussion on RAG pipelines and knowledge graphs."
+    },
+    {
+        "id": 9,
+        "intent": "Collaboration proposal for a guest blog",
+        "facts": [
+            "Theme is AI ethics",
+            "Target audience is developers",
+            "Proposed draft by next week"
+        ],
+        "tone": "Friendly and collaborative",
+        "reference_email": "Subject: Collaboration Proposal - AI Ethics Blog\n\nHi! I'd love to collaborate on a blog post about AI ethics for your developer audience. I can have a draft ready by next week."
+    },
+    {
+        "id": 10,
+        "intent": "Reminder for an unpaid invoice",
+        "facts": [
+            "Invoice #1024",
+            "Amount: $1,200",
+            "Due 10 days ago"
+        ],
+        "tone": "Firm but polite",
+        "reference_email": "Subject: Overdue Invoice #1024\n\nThis is a reminder that Invoice #1024 for $1,200 was due 10 days ago. Please process the payment at your earliest convenience."
+    }
+]
